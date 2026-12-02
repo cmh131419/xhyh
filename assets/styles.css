@@ -638,6 +638,31 @@ section {
   .nav-phone { padding: 7px 10px; font-size: 12px; gap: 4px; }
   .nav-phone-num { letter-spacing: 0; }
 }
+
+/* ¥499 轻诊断体验包常驻入口（2026-12-02 新增，全站统一） */
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #c8912f, #a4711c);
+  color: #fff !important;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  box-shadow: 0 1px 0 rgba(0,0,0,.10);
+  transition: background 0.2s;
+}
+.nav-cta:hover { background: linear-gradient(135deg, #b07f22, #8b5e14); }
+.nav-cta-tag { font-size: 11px; opacity: .9; }
+@media (max-width: 860px) {
+  .nav-cta { padding: 7px 10px; font-size: 12px; gap: 3px; }
+  .nav-cta-tag { display: none; }
+}
 @media (max-width: 420px) {
   .nav-phone-icon { display: none; }
   .nav-phone { padding: 7px 9px; font-size: 12px; }
