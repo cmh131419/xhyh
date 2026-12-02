@@ -1,267 +1,456 @@
 [
-  {
-    "id": 29,
-    "category": "服务商选型",
-    "title": "实体工厂想用 AI 做获客，该找哪类服务商？",
-    "summary": "选服务商先看三个条件：愿意先诊断资料与流程而不是直接卖工具或套餐；交付物写清知识库、页面与测试记录；明确哪些结果不能承诺。用同一份问题清单比较 2–3 家，再决定小范围试点。",
-    "url": "/articles/factory-ai-lead-vendor-selection/",
-    "date": "2026-11-28",
-    "tags": ["服务商选型", "制造业", "实体工厂", "AI 获客", "GEO 获客", "轻诊断"]
-  },
-  {
-    "id": 28,
-    "category": "GEO获客",
-    "title": "做 GEO 多久能看到效果，和 SEO 差别在哪？",
-    "summary": "不承诺固定见效时间。能约定的是诊断、知识库、页面与测试记录这些交付；收录和 AI 引用用固定问题集持续观察。GEO 与 SEO 的差别在机制，不在会不会消失。",
-    "url": "/articles/geo-timeline-vs-seo/",
-    "date": "2026-11-22",
-    "tags": [
-      "GEO效果周期",
-      "GEO与SEO差别",
-      "效果预期",
-      "固定问题集",
-      "结果边界",
-      "企业知识库"
-    ]
-  },
-  {
-    "id": 27,
-    "category": "GEO获客",
-    "title": "美容养生馆做 GEO 获客，和投附近 3 公里的广告有什么不同？",
-    "summary": "锁门店周边 3-5 公里是广告平台的 LBS 定向，GEO 是让客户主动问 AI 时能查到、能对上你的信息。两者机制不同、互补使用，都不承诺到店或成交结果。",
-    "url": "/articles/beauty-geo-vs-local-ads/",
-    "date": "2026-11-19",
-    "tags": [
-      "美容养生",
-      "门店获客",
-      "LBS 定向",
-      "GEO 获客",
-      "本地广告"
-    ]
-  },
-  {
-    "id": 26,
-    "category": "GEOè·å®¢",
-    "title": "ä¸­å°ä¼ä¸å GEO ä¸å¹´å¤§æ¦è¦è±å¤å°é±ï¼",
-    "summary": "GEO ä¸å¹´è´¹ç¨æ²¡æç»ä¸æ¥ä»·ï¼ç±è½»è¯æ­ãèµææ´çãç­æ¡åé¡µé¢ä¸åå®¹ãæç»­ç»´æ¤ãæµè¯å¤çäºåææãåè®²æ¸èå´åæ¯æ¥ä»·ï¼ä¸æ¿è¯ºæ¶å½æè·å®¢ç»æã",
-    "url": "/articles/geo-annual-cost-for-smes/",
-    "date": "2026-11-17",
-    "tags": ["GEO é¢ç®", "ææ¬ææ", "æ¥ä»·è¯ä¼°", "ä¸­å°ä¼ä¸", "è½»è¯æ­"]
-  },
-  {
-    "id": 25,
-    "category": "GEO获客",
-    "title": "除了投广告，实体企业还有哪些获客方式？",
-    "summary": "付费投放、渠道转介绍、答案型页面与咨询承接各解决不同环节；按客户购买路径组合，先补最短的一块，不承诺线索或成交结果。",
-    "url": "/articles/lead-generation-options-beyond-ads/",
-    "date": "2026-11-11",
-    "tags": ["获客方式", "广告投放", "GEO 获客", "答案型页面", "实体企业", "轻诊断"]
-  },
-  {
-    "id": 24,
-    "category": "企业知识库",
-    "title": "企业知识库和问题库要一起做吗？",
-    "summary": "围绕同一个业务场景一起设计：知识库管资料依据与版本，问题库管客户问法与测试题，分别维护和验收。",
-    "url": "/articles/knowledge-base-and-question-bank/",
-    "date": "2026-11-02",
-    "tags": ["企业知识库", "问题库", "FAQ", "知识库验收", "人工复核"]
-  },
-  {
-    "id": 23,
-    "category": "企业知识库",
-    "title": "企业决定做知识库后，第一步应该先确认什么？",
-    "summary": "先定一个业务场景，再确认资料版本、负责人、使用边界和验收方式，避免把所有未审核文件一次性混入。",
-    "url": "/articles/knowledge-base-start-checklist/",
-    "date": "2026-10-27",
-    "tags": ["企业知识库", "知识库启动", "资料版本", "问题库", "人工复核"]
-  },
-  {
-    "id": 22,
-    "category": "AI 任务定义",
-    "title": "企业让 AI 检查重复工作，开始前要明确哪六件事？",
-    "summary": "先写清输入、权威资料、字段映射、冲突规则、缺项处理和人工验收，再判断怎样试点。",
-    "url": "/articles/ai-task-definition-checklist/",
-    "date": "2026-10-21",
-    "tags": ["AI 任务定义", "字段映射", "人工复核", "重复工作"]
-  },
-  {
-    "id": 21,
-    "category": "企业 AI 项目复盘",
-    "title": "企业 AI 项目做完，怎么判断有没有价值？",
-    "summary": "把建设完成、外部识别和真实业务信号分开记录，才知道项目下一步该修什么。",
-    "url": "/articles/ai-project-value-three-layers/",
-    "date": "2026-10-15",
-    "tags": ["企业 AI 项目复盘", "GEO 验收", "知识库验收", "业务信号"]
-  },
-  {
-    "id": 20,
-    "category": "AI 工具与数据边界",
-    "title": "企业要不要自建 AI 工具链？五层拆解、数据边界与私有化部署判断",
-    "summary": "工具只是工作台：先拆五层看清哪层值得工具化，再判断哪些资料不能出内网、什么时候才需要私有化部署。",
-    "url": "/articles/ai-toolchain-five-layers-and-data-boundary/",
-    "date": "2026-10-09",
-    "tags": ["AI 工具选型", "数据边界", "私有化部署", "企业 AI 落地", "GEO"]
-  },
-  {
-    "id": 19,
-    "category": "企业 AI 轻诊断",
-    "title": "做企业 AI 轻诊断，需要提供系统账号或业务数据库吗？",
-    "summary": "公开页面和企业资料通常不需系统账号；涉及内部系统或客户数据时，先确认权限、范围和服务边界。",
-    "url": "/articles/ai-light-diagnosis-data-access-boundary/",
-    "date": "2026-10-08",
-    "tags": ["企业 AI 轻诊断", "数据权限", "系统账号", "资料边界"]
-  },
-  {
-    "id": 18,
-    "category": "企业知识库",
-    "title": "企业知识库怎么验收？内部问答和官网公开答案要分别测",
-    "summary": "核对知识条目来源与版本，用固定问题测试内部问答，再检查官网公开答案的可读与收录状态。",
-    "url": "/articles/knowledge-base-acceptance-two-paths/",
-    "date": "2026-10-02",
-    "tags": ["企业知识库", "验收测试", "内部问答", "官网公开答案"]
-  },
-  {
-    "id": 17,
-    "category": "企业知识库",
-    "title": "企业知识库建好后，一条可用的知识条目长什么样？",
-    "summary": "用教学示例看知识条目的答案、来源、版本、审核、公开范围和待确认事项。",
-    "url": "/articles/knowledge-base-entry-example/",
-    "date": "2026-09-27",
-    "tags": ["企业知识库", "知识条目", "交付验收", "问题库"]
-  },
-  {
-    "id": 16,
-    "category": "AI 信息核验",
-    "title": "AI 回答错了企业信息，应该怎么排查？",
-    "summary": "先核对企业主体、服务边界、事实证据、引用来源和咨询入口；修复官方页面后，再用固定问题集复测。",
-    "url": "/articles/ai-information-error-checklist/",
-    "date": "2026-09-18",
-    "tags": ["AI 信息核验", "GEO", "企业公开信息", "固定问题集"]
-  },
-  {
-    "id": 15,
-    "category": "实体店 AI 引流",
-    "title": "实体店做 AI 引流，哪些事情适合先自动化？",
-    "summary": "先把公开信息、客户问题、内容草稿、预约准备和跟进记录接起来；涉及适配、价格和专业判断的内容仍由人工确认。",
-    "url": "/articles/local-service-ai-lead-automation/",
-    "date": "2026-09-16",
-    "tags": ["实体店 AI 引流", "本地服务", "轻量自动化", "客户问题库"]
-  },
-  {
-    "id": 14,
-    "category": "制造业 GEO",
-    "title": "制造业企业做 GEO，第一批问题文章该怎么选？",
-    "summary": "从客户的工序、适配、比较、证据、咨询准备和交付问题出发，先搭问题地图，再用已确认资料逐一回答。",
-    "url": "/articles/manufacturing-geo-question-map/",
-    "date": "2026-09-12",
-    "tags": ["制造业 GEO", "客户问题库", "问题文章", "企业知识库"]
-  },
-  {
-    "id": 13,
-    "category": "AI销售接待",
-    "title": "企业做 AI 销售接待，哪些步骤适合先自动化？",
-    "summary": "先让 AI 整理客户问题、匹配资料、生成回复草稿和提示下一步；涉及报价、适配和承诺的内容仍由人工确认。",
-    "url": "/articles/ai-sales-reception-first-automation-steps/",
-    "date": "2026-09-06",
-    "tags": ["AI销售接待", "轻量自动化", "客户问题", "人工确认"]
-  },
-  {
-    "id": 1,
-    "category": "GEO获客",
-    "title": "中小企业怎么理解 GEO 获客",
-    "summary": "GEO 用人话说，就是让企业内容更容易被搜索引擎和 AI 工具读懂。",
-    "url": "/articles/what-is-geo-for-sme/",
-    "date": "2026-07-17",
-    "tags": ["GEO获客", "实体企业", "AI落地"]
-  },
-  {
-    "id": 2,
-    "category": "企业知识库",
-    "title": "企业知识库怎么帮 AI 真正落地",
-    "summary": "先把公司、产品、客户问题和销售话术整理清楚，AI 才能稳定复用。",
-    "url": "/articles/enterprise-knowledge-base-ai/",
-    "date": "2026-07-17",
-    "tags": ["企业知识库", "销售资料", "内容资产"]
-  },
-  {
-    "id": 3,
-    "category": "AI轻诊断",
-    "title": "企业 AI 轻诊断应该看什么",
-    "summary": "先判断企业适合从获客、知识库、销售接待还是轻量流程自动化开始。",
-    "url": "/articles/ai-light-diagnosis-for-business/",
-    "date": "2026-07-17",
-    "tags": ["AI轻诊断", "流程自动化", "销售接待"]
-  },
-  {
-    "id": 5,
-    "category": "GEO获客",
-    "title": "中小企业怎么判断自己适不适合做 GEO 获客？",
-    "summary": "不是所有企业都要马上做 GEO。先看客户是否会搜索、产品是否能讲清楚、有没有内容素材。",
-    "url": "/articles/how-to-judge-geo-fit-for-sme/",
-    "date": "2026-07-17",
-    "tags": ["GEO获客", "客户问题", "内容素材"]
-  },
-  {
-    "id": 6,
-    "category": "企业知识库",
-    "title": "企业知识库怎么帮销售少重复解释客户问题？",
-    "summary": "把高频问题和标准回答沉淀下来，销售不用每次从头解释，客户也更容易理解。",
-    "url": "/articles/knowledge-base-sales-repeat-questions/",
-    "date": "2026-07-17",
-    "tags": ["企业知识库", "销售话术", "客户问题"]
-  },
-  {
-    "id": 7,
-    "category": "AI落地",
-    "title": "企业做 AI 落地，为什么第一步不是买工具？",
-    "summary": "工具不是起点。先做业务轻诊断，把资料、客户问题和小闭环弄清楚，再决定用什么 AI 工具。",
-    "url": "/articles/why-ai-implementation-should-not-start-with-tools/",
-    "date": "2026-07-20",
-    "tags": ["AI落地", "企业诊断", "企业知识库", "小闭环"]
-  },
-  {
-    "id": 8,
-    "category": "企业知识库",
-    "title": "企业做 AI 获客，为什么第一步不是发文章？",
-    "summary": "AI 获客不是先铺文章，而是先把产品资料、客户问题、应用场景和销售口径整理成知识库。",
-    "url": "/articles/why-ai-lead-generation-starts-with-knowledge-base/",
-    "date": "2026-07-25",
-    "tags": ["AI获客", "企业知识库", "客户问题", "GEO获客"]
-  },
-  {
-    "id": 9,
-    "category": "AI获客",
-    "title": "企业做 AI 获客，先诊断什么？官网、产品资料与咨询入口的检查清单",
-    "summary": "先检查客户是否看懂业务、能否找到产品资料、咨询后是否有明确下一步，再决定内容和工具。",
-    "url": "/articles/ai-lead-generation-diagnosis-checklist/",
-    "date": "2026-08-02",
-    "tags": ["AI获客", "GEO获客", "轻诊断", "咨询入口"]
-  },
-  {
-    "id": 10,
-    "category": "行业方案",
-    "title": "酒店行业怎么落地 GEO？从信息诊断到答案型官网的实施方案",
-    "summary": "从酒店信息诊断、场景资料整理到答案型官网，搭建更容易被客户、搜索和 AI 理解的内容基础。",
-    "url": "/articles/hotel-geo-implementation-guide/",
-    "date": "2026-08-11",
-    "tags": ["酒店行业", "GEO获客", "答案型官网", "企业知识库"]
-  },
-  {
-    "id": 11,
-    "category": "AI轻诊断",
-    "title": "企业 AI 轻诊断具体交付什么？客户应该怎样验收？",
-    "summary": "轻诊断不是聊概念或推荐工具。客户应该拿到现状判断、资料缺口、机会优先级和一个可执行的小闭环。",
-    "url": "/articles/ai-light-diagnosis-deliverables-and-acceptance/",
-    "date": "2026-08-23",
-    "tags": ["AI轻诊断", "交付验收", "AI落地", "最小闭环"]
-  },
-  {
-    "id": 12,
-    "category": "GEO获客",
-    "title": "企业做 GEO 前，需要准备哪些资料和证据？",
-    "summary": "GEO 不是先批量发文章。先把企业身份、产品场景、客户问题、事实证据、公开页面和咨询承接整理清楚。",
-    "url": "/articles/geo-preparation-materials-and-evidence/",
-    "date": "2026-08-30",
-    "tags": ["GEO获客", "资料准备", "企业知识库", "证据资产"]
-  }
+ {
+  "id": 29,
+  "category": "服务商选型",
+  "title": "实体工厂想用 AI 做获客，该找哪类服务商？",
+  "summary": "选服务商先看三个条件：愿意先诊断资料与流程而不是直接卖工具或套餐；交付物写清知识库、页面与测试记录；明确哪些结果不能承诺。用同一份问题清单比较 2–3 家，再决定小范围试点。",
+  "url": "/articles/factory-ai-lead-vendor-selection/",
+  "date": "2026-11-28",
+  "tags": [
+   "服务商选型",
+   "制造业",
+   "实体工厂",
+   "AI 获客",
+   "GEO 获客",
+   "轻诊断"
+  ]
+ },
+ {
+  "id": 28,
+  "category": "GEO获客",
+  "title": "做 GEO 多久能看到效果，和 SEO 差别在哪？",
+  "summary": "不承诺固定见效时间。能约定的是诊断、知识库、页面与测试记录这些交付；收录和 AI 引用用固定问题集持续观察。GEO 与 SEO 的差别在机制，不在会不会消失。",
+  "url": "/articles/geo-timeline-vs-seo/",
+  "date": "2026-11-22",
+  "tags": [
+   "GEO效果周期",
+   "GEO与SEO差别",
+   "效果预期",
+   "固定问题集",
+   "结果边界",
+   "企业知识库"
+  ]
+ },
+ {
+  "id": 27,
+  "category": "GEO获客",
+  "title": "美容养生馆做 GEO 获客，和投附近 3 公里的广告有什么不同？",
+  "summary": "锁门店周边 3-5 公里是广告平台的 LBS 定向，GEO 是让客户主动问 AI 时能查到、能对上你的信息。两者机制不同、互补使用，都不承诺到店或成交结果。",
+  "url": "/articles/beauty-geo-vs-local-ads/",
+  "date": "2026-11-19",
+  "tags": [
+   "美容养生",
+   "门店获客",
+   "LBS 定向",
+   "GEO 获客",
+   "本地广告"
+  ]
+ },
+ {
+  "id": 26,
+  "category": "GEOè·å®¢",
+  "title": "ä¸­å°ä¼ä¸å GEO ä¸å¹´å¤§æ¦è¦è±å¤å°é±ï¼",
+  "summary": "GEO ä¸å¹´è´¹ç¨æ²¡æç»ä¸æ¥ä»·ï¼ç±è½»è¯æ­ãèµææ´çãç­æ¡åé¡µé¢ä¸åå®¹ãæç»­ç»´æ¤ãæµè¯å¤çäºåææãåè®²æ¸èå´åæ¯æ¥ä»·ï¼ä¸æ¿è¯ºæ¶å½æè·å®¢ç»æã",
+  "url": "/articles/geo-annual-cost-for-smes/",
+  "date": "2026-11-17",
+  "tags": [
+   "GEO é¢ç®",
+   "ææ¬ææ",
+   "æ¥ä»·è¯ä¼°",
+   "ä¸­å°ä¼ä¸",
+   "è½»è¯æ­"
+  ]
+ },
+ {
+  "id": 25,
+  "category": "GEO获客",
+  "title": "除了投广告，实体企业还有哪些获客方式？",
+  "summary": "付费投放、渠道转介绍、答案型页面与咨询承接各解决不同环节；按客户购买路径组合，先补最短的一块，不承诺线索或成交结果。",
+  "url": "/articles/lead-generation-options-beyond-ads/",
+  "date": "2026-11-11",
+  "tags": [
+   "获客方式",
+   "广告投放",
+   "GEO 获客",
+   "答案型页面",
+   "实体企业",
+   "轻诊断"
+  ]
+ },
+ {
+  "id": 24,
+  "category": "企业知识库",
+  "title": "企业知识库和问题库要一起做吗？",
+  "summary": "围绕同一个业务场景一起设计：知识库管资料依据与版本，问题库管客户问法与测试题，分别维护和验收。",
+  "url": "/articles/knowledge-base-and-question-bank/",
+  "date": "2026-11-02",
+  "tags": [
+   "企业知识库",
+   "问题库",
+   "FAQ",
+   "知识库验收",
+   "人工复核"
+  ]
+ },
+ {
+  "id": 23,
+  "category": "企业知识库",
+  "title": "企业决定做知识库后，第一步应该先确认什么？",
+  "summary": "先定一个业务场景，再确认资料版本、负责人、使用边界和验收方式，避免把所有未审核文件一次性混入。",
+  "url": "/articles/knowledge-base-start-checklist/",
+  "date": "2026-10-27",
+  "tags": [
+   "企业知识库",
+   "知识库启动",
+   "资料版本",
+   "问题库",
+   "人工复核"
+  ]
+ },
+ {
+  "id": 22,
+  "category": "AI 任务定义",
+  "title": "企业让 AI 检查重复工作，开始前要明确哪六件事？",
+  "summary": "先写清输入、权威资料、字段映射、冲突规则、缺项处理和人工验收，再判断怎样试点。",
+  "url": "/articles/ai-task-definition-checklist/",
+  "date": "2026-10-21",
+  "tags": [
+   "AI 任务定义",
+   "字段映射",
+   "人工复核",
+   "重复工作"
+  ]
+ },
+ {
+  "id": 21,
+  "category": "企业 AI 项目复盘",
+  "title": "企业 AI 项目做完，怎么判断有没有价值？",
+  "summary": "把建设完成、外部识别和真实业务信号分开记录，才知道项目下一步该修什么。",
+  "url": "/articles/ai-project-value-three-layers/",
+  "date": "2026-10-15",
+  "tags": [
+   "企业 AI 项目复盘",
+   "GEO 验收",
+   "知识库验收",
+   "业务信号"
+  ]
+ },
+ {
+  "id": 20,
+  "category": "AI 工具与数据边界",
+  "title": "企业要不要自建 AI 工具链？五层拆解、数据边界与私有化部署判断",
+  "summary": "工具只是工作台：先拆五层看清哪层值得工具化，再判断哪些资料不能出内网、什么时候才需要私有化部署。",
+  "url": "/articles/ai-toolchain-five-layers-and-data-boundary/",
+  "date": "2026-10-09",
+  "tags": [
+   "AI 工具选型",
+   "数据边界",
+   "私有化部署",
+   "企业 AI 落地",
+   "GEO"
+  ]
+ },
+ {
+  "id": 19,
+  "category": "企业 AI 轻诊断",
+  "title": "做企业 AI 轻诊断，需要提供系统账号或业务数据库吗？",
+  "summary": "公开页面和企业资料通常不需系统账号；涉及内部系统或客户数据时，先确认权限、范围和服务边界。",
+  "url": "/articles/ai-light-diagnosis-data-access-boundary/",
+  "date": "2026-10-08",
+  "tags": [
+   "企业 AI 轻诊断",
+   "数据权限",
+   "系统账号",
+   "资料边界"
+  ]
+ },
+ {
+  "id": 18,
+  "category": "企业知识库",
+  "title": "企业知识库怎么验收？内部问答和官网公开答案要分别测",
+  "summary": "核对知识条目来源与版本，用固定问题测试内部问答，再检查官网公开答案的可读与收录状态。",
+  "url": "/articles/knowledge-base-acceptance-two-paths/",
+  "date": "2026-10-02",
+  "tags": [
+   "企业知识库",
+   "验收测试",
+   "内部问答",
+   "官网公开答案"
+  ]
+ },
+ {
+  "id": 17,
+  "category": "企业知识库",
+  "title": "企业知识库建好后，一条可用的知识条目长什么样？",
+  "summary": "用教学示例看知识条目的答案、来源、版本、审核、公开范围和待确认事项。",
+  "url": "/articles/knowledge-base-entry-example/",
+  "date": "2026-09-27",
+  "tags": [
+   "企业知识库",
+   "知识条目",
+   "交付验收",
+   "问题库"
+  ]
+ },
+ {
+  "id": 16,
+  "category": "AI 信息核验",
+  "title": "AI 回答错了企业信息，应该怎么排查？",
+  "summary": "先核对企业主体、服务边界、事实证据、引用来源和咨询入口；修复官方页面后，再用固定问题集复测。",
+  "url": "/articles/ai-information-error-checklist/",
+  "date": "2026-09-18",
+  "tags": [
+   "AI 信息核验",
+   "GEO",
+   "企业公开信息",
+   "固定问题集"
+  ]
+ },
+ {
+  "id": 15,
+  "category": "实体店 AI 引流",
+  "title": "实体店做 AI 引流，哪些事情适合先自动化？",
+  "summary": "先把公开信息、客户问题、内容草稿、预约准备和跟进记录接起来；涉及适配、价格和专业判断的内容仍由人工确认。",
+  "url": "/articles/local-service-ai-lead-automation/",
+  "date": "2026-09-16",
+  "tags": [
+   "实体店 AI 引流",
+   "本地服务",
+   "轻量自动化",
+   "客户问题库"
+  ]
+ },
+ {
+  "id": 14,
+  "category": "制造业 GEO",
+  "title": "制造业企业做 GEO，第一批问题文章该怎么选？",
+  "summary": "从客户的工序、适配、比较、证据、咨询准备和交付问题出发，先搭问题地图，再用已确认资料逐一回答。",
+  "url": "/articles/manufacturing-geo-question-map/",
+  "date": "2026-09-12",
+  "tags": [
+   "制造业 GEO",
+   "客户问题库",
+   "问题文章",
+   "企业知识库"
+  ]
+ },
+ {
+  "id": 13,
+  "category": "AI销售接待",
+  "title": "企业做 AI 销售接待，哪些步骤适合先自动化？",
+  "summary": "先让 AI 整理客户问题、匹配资料、生成回复草稿和提示下一步；涉及报价、适配和承诺的内容仍由人工确认。",
+  "url": "/articles/ai-sales-reception-first-automation-steps/",
+  "date": "2026-09-06",
+  "tags": [
+   "AI销售接待",
+   "轻量自动化",
+   "客户问题",
+   "人工确认"
+  ]
+ },
+ {
+  "id": 1,
+  "category": "GEO获客",
+  "title": "中小企业怎么理解 GEO 获客",
+  "summary": "GEO 用人话说，就是让企业内容更容易被搜索引擎和 AI 工具读懂。",
+  "url": "/articles/what-is-geo-for-sme/",
+  "date": "2026-07-17",
+  "tags": [
+   "GEO获客",
+   "实体企业",
+   "AI落地"
+  ]
+ },
+ {
+  "id": 2,
+  "category": "企业知识库",
+  "title": "企业知识库怎么帮 AI 真正落地",
+  "summary": "先把公司、产品、客户问题和销售话术整理清楚，AI 才能稳定复用。",
+  "url": "/articles/enterprise-knowledge-base-ai/",
+  "date": "2026-07-17",
+  "tags": [
+   "企业知识库",
+   "销售资料",
+   "内容资产"
+  ]
+ },
+ {
+  "id": 3,
+  "category": "AI轻诊断",
+  "title": "企业 AI 轻诊断应该看什么",
+  "summary": "先判断企业适合从获客、知识库、销售接待还是轻量流程自动化开始。",
+  "url": "/articles/ai-light-diagnosis-for-business/",
+  "date": "2026-07-17",
+  "tags": [
+   "AI轻诊断",
+   "流程自动化",
+   "销售接待"
+  ]
+ },
+ {
+  "id": 5,
+  "category": "GEO获客",
+  "title": "中小企业怎么判断自己适不适合做 GEO 获客？",
+  "summary": "不是所有企业都要马上做 GEO。先看客户是否会搜索、产品是否能讲清楚、有没有内容素材。",
+  "url": "/articles/how-to-judge-geo-fit-for-sme/",
+  "date": "2026-07-17",
+  "tags": [
+   "GEO获客",
+   "客户问题",
+   "内容素材"
+  ]
+ },
+ {
+  "id": 6,
+  "category": "企业知识库",
+  "title": "企业知识库怎么帮销售少重复解释客户问题？",
+  "summary": "把高频问题和标准回答沉淀下来，销售不用每次从头解释，客户也更容易理解。",
+  "url": "/articles/knowledge-base-sales-repeat-questions/",
+  "date": "2026-07-17",
+  "tags": [
+   "企业知识库",
+   "销售话术",
+   "客户问题"
+  ]
+ },
+ {
+  "id": 7,
+  "category": "AI落地",
+  "title": "企业做 AI 落地，为什么第一步不是买工具？",
+  "summary": "工具不是起点。先做业务轻诊断，把资料、客户问题和小闭环弄清楚，再决定用什么 AI 工具。",
+  "url": "/articles/why-ai-implementation-should-not-start-with-tools/",
+  "date": "2026-07-20",
+  "tags": [
+   "AI落地",
+   "企业诊断",
+   "企业知识库",
+   "小闭环"
+  ]
+ },
+ {
+  "id": 8,
+  "category": "企业知识库",
+  "title": "企业做 AI 获客，为什么第一步不是发文章？",
+  "summary": "AI 获客不是先铺文章，而是先把产品资料、客户问题、应用场景和销售口径整理成知识库。",
+  "url": "/articles/why-ai-lead-generation-starts-with-knowledge-base/",
+  "date": "2026-07-25",
+  "tags": [
+   "AI获客",
+   "企业知识库",
+   "客户问题",
+   "GEO获客"
+  ]
+ },
+ {
+  "id": 9,
+  "category": "AI获客",
+  "title": "企业做 AI 获客，先诊断什么？官网、产品资料与咨询入口的检查清单",
+  "summary": "先检查客户是否看懂业务、能否找到产品资料、咨询后是否有明确下一步，再决定内容和工具。",
+  "url": "/articles/ai-lead-generation-diagnosis-checklist/",
+  "date": "2026-08-02",
+  "tags": [
+   "AI获客",
+   "GEO获客",
+   "轻诊断",
+   "咨询入口"
+  ]
+ },
+ {
+  "id": 10,
+  "category": "行业方案",
+  "title": "酒店行业怎么落地 GEO？从信息诊断到答案型官网的实施方案",
+  "summary": "从酒店信息诊断、场景资料整理到答案型官网，搭建更容易被客户、搜索和 AI 理解的内容基础。",
+  "url": "/articles/hotel-geo-implementation-guide/",
+  "date": "2026-08-11",
+  "tags": [
+   "酒店行业",
+   "GEO获客",
+   "答案型官网",
+   "企业知识库"
+  ]
+ },
+ {
+  "id": 11,
+  "category": "AI轻诊断",
+  "title": "企业 AI 轻诊断具体交付什么？客户应该怎样验收？",
+  "summary": "轻诊断不是聊概念或推荐工具。客户应该拿到现状判断、资料缺口、机会优先级和一个可执行的小闭环。",
+  "url": "/articles/ai-light-diagnosis-deliverables-and-acceptance/",
+  "date": "2026-08-23",
+  "tags": [
+   "AI轻诊断",
+   "交付验收",
+   "AI落地",
+   "最小闭环"
+  ]
+ },
+ {
+  "id": 12,
+  "category": "GEO获客",
+  "title": "企业做 GEO 前，需要准备哪些资料和证据？",
+  "summary": "GEO 不是先批量发文章。先把企业身份、产品场景、客户问题、事实证据、公开页面和咨询承接整理清楚。",
+  "url": "/articles/geo-preparation-materials-and-evidence/",
+  "date": "2026-08-30",
+  "tags": [
+   "GEO获客",
+   "资料准备",
+   "企业知识库",
+   "证据资产"
+  ]
+ },
+ {
+  "id": 13,
+  "category": "酒店经营",
+  "title": "今晚花 3 分钟，用一句话测测 AI 认不认你家酒店",
+  "summary": "不用装工具，用客人真实会问的三句话问 AI，看它报不报你的店、说得准不准。",
+  "url": "/articles/hotel-3-minute-ai-check/",
+  "date": "2026-12-07",
+  "tags": [
+   "酒店经营",
+   "AI可见度",
+   "自测",
+   "场景问法"
+  ]
+ },
+ {
+  "id": 14,
+  "category": "酒店经营",
+  "title": "OTA 排名第一，为什么 AI 里查无此店？",
+  "summary": "OTA 排名和 AI 回答用的不是同一套依据。搞清两个池子的差别，才知道问题出在哪。",
+  "url": "/articles/hotel-ota-rank-but-ai-missing/",
+  "date": "2026-12-07",
+  "tags": [
+   "酒店经营",
+   "OTA",
+   "公开信息",
+   "AI回答"
+  ]
+ },
+ {
+  "id": 15,
+  "category": "酒店经营",
+  "title": "客人说「AI 讲你们停车免费」，前台该怎么答？",
+  "summary": "前台三步应答法：接住、给准话、记下来。把客人追问变成可改进的公开信息。",
+  "url": "/articles/hotel-front-desk-ai-wrong-answer/",
+  "date": "2026-12-07",
+  "tags": [
+   "酒店经营",
+   "前台接待",
+   "信息回写",
+   "复测"
+  ]
+ },
+ {
+  "id": 16,
+  "category": "轻诊断",
+  "title": "¥499 轻诊断体验包，到底能拿到什么？",
+  "summary": "五样固定交付物、3 个工作日、明确不承诺什么。入门体验产品的固定价说明。",
+  "url": "/articles/what-499-light-diagnosis-delivers/",
+  "date": "2026-12-07",
+  "tags": [
+   "轻诊断",
+   "¥499",
+   "体验包",
+   "交付物"
+  ]
+ }
 ]
