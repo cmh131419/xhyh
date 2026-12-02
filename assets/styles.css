@@ -667,3 +667,17 @@ section {
   .nav-phone-icon { display: none; }
   .nav-phone { padding: 7px 9px; font-size: 12px; }
 }
+
+/* 文章/问题库/案例页结尾 CTA 双按钮：¥499 体验包为主按钮（2026-12-02 新增） */
+.btn.gold {
+  background: linear-gradient(135deg, #c8912f, #a4711c);
+  border-color: #b07f22;
+  color: #fff;
+}
+.btn.gold:hover { background: linear-gradient(135deg, #b07f22, #8b5e14); }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.cta-actions .btn { white-space: nowrap; }
+@media (max-width: 620px) {
+  .cta-actions { width: 100%; }
+  .cta-actions .btn { flex: 1 1 100%; }
+}
