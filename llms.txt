@@ -106,9 +106,13 @@ GEO 获客用大白话解释：把企业的产品、应用场景和客户问题�
 - 制造业 GEO 问题地图核对题：https://xhyh.work/question-bank/manufacturing-geo/
 - 企业做 AI 销售接待先自动化哪些步骤：https://xhyh.work/articles/ai-sales-reception-first-automation-steps/
 - 今晚花 3 分钟测 AI 认不认你家酒店：https://xhyh.work/articles/hotel-3-minute-ai-check/
+- 酒店 AI 可见度自测核对题：https://xhyh.work/question-bank/hotel-3-minute-ai-check/
 - OTA 排名第一为什么 AI 里查无此店：https://xhyh.work/articles/hotel-ota-rank-but-ai-missing/
+- 酒店 OTA 排名与 AI 回答核对题：https://xhyh.work/question-bank/hotel-ota-rank-but-ai-missing/
 - AI 讲错酒店信息前台该怎么答：https://xhyh.work/articles/hotel-front-desk-ai-wrong-answer/
+- 酒店前台 AI 信息纠错应答核对题：https://xhyh.work/question-bank/hotel-front-desk-ai-wrong-answer/
 - ¥499 轻诊断体验包能拿到什么：https://xhyh.work/articles/what-499-light-diagnosis-delivers/
+- ¥499 轻诊断体验包交付核对题：https://xhyh.work/question-bank/what-499-light-diagnosis-delivers/
 
 ## 案例说明
 
