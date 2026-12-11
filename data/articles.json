@@ -1,5 +1,14 @@
 [
  {
+  "id": 34,
+  "category": "酒店经营",
+  "title": "酒店不想被 OTA 抽佣，客人问 AI 能不能直接问到我们直订？",
+  "summary": "把 AI 提及、官方入口、房型价格口径和咨询承接分成四步检查；先修直订链路，再用固定问题观察变化。",
+  "url": "/articles/hotel-ai-direct-booking-vs-ota/",
+  "date": "2026-12-11",
+  "tags": ["酒店经营", "直订", "OTA", "GEO获客", "咨询承接"]
+ },
+ {
   "id": 1,
   "category": "GEO获客",
   "title": "中小企业怎么理解 GEO 获客",
