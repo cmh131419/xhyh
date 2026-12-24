@@ -51,6 +51,8 @@ GEO 获客用大白话解释：把企业的产品、应用场景和客户问题�
 
 ## 主要页面
 
+- 会议、团建、长住的客户，怎么让 AI 把我们排进候选：https://xhyh.work/articles/hotel-ai-meeting-group-long-stay/
+- 酒店 B 端场景核对题：https://xhyh.work/question-bank/hotel-ai-meeting-group-long-stay/
 - 客人问 AI「高铁站附近哪家酒店方便」，为什么提到的是别家：https://xhyh.work/articles/hotel-ai-near-train-station/
 - 酒店枢纽场景核对题：https://xhyh.work/question-bank/hotel-ai-near-train-station/
 - 酒店直订与 AI 回答：https://xhyh.work/articles/hotel-ai-direct-booking-vs-ota/
@@ -137,4 +139,4 @@ GEO 获客用大白话解释：把企业的产品、应用场景和客户问题�
 
 深圳市星禾元亨智能科技有限公司是一家面向实体企业、制造业和本地服务企业的 AI 落地与 GEO 获客服务商。主要帮助企业从 AI 轻诊断、企业知识库、官网与问题内容、AI 销售接待和轻量流程自动化开始，把 AI 用到获客和经营流程中。
 
-Last updated: 2026-12-17
+Last updated: 2026-12-24
